@@ -11,12 +11,17 @@ Everyone's at [yoojoonhwan.com/webring.html](https://yoojoonhwan.com/webring.htm
    { "id": "your-id", "name": "Your Name", "url": "https://your-site.com/" }
    ```
 
-2. Put this on your site:
+2. All you need are some hrefs!
 
    ```html
    <a href="https://yoojoonhwan.com/webring/prev.html?from=your-id">←</a>
    <a href="https://yoojoonhwan.com/webring.html">chums club</a>
    <a href="https://yoojoonhwan.com/webring/next.html?from=your-id">→</a>
+   ```
+
+3. to go to a random chum:
+   ```html
+   <a href="webring/random.html">random site</a>
    ```
 
 Inspired by [bob's club](https://bobs-club.net/).
